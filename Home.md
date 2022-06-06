@@ -34,3 +34,19 @@ Kamikaze Trees launcher - shoots moving land mines trees to the enemy.
 |  <img src="https://user-images.githubusercontent.com/104906253/172079410-898a6af6-5006-473f-b6ca-22af24d4bbb5.png" width="64"> | HP: 2000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
 <img src="https://user-images.githubusercontent.com/104906253/172079823-d77d715c-45b6-4abe-b0d9-d4fb286bb6c5.png" width="240"> 
 
+***
+
+**Gil-F** <br />
+Big Sniper - Good against high health units. OOF damage. Slow rate of fire. Attacks land and sea targets..  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172080611-eb5e11d6-741e-4524-829e-50296088ee36.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172080559-949514eb-3b74-40c7-9fe8-e0256e5987d2.png" width="64"> | HP: 1000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 12 <br /> Acceleration: 120 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 0.25 <br /> max range: 220 <br /> Target: Land and sea <br /> <br /> | damage: over 9000 <br /> splash: none <br /> spec: tactical missile <br />velocity: 400 |
+
+<img src="https://user-images.githubusercontent.com/104906253/172079823-d77d715c-45b6-4abe-b0d9-d4fb286bb6c5.png" width="240"> 
+
+
