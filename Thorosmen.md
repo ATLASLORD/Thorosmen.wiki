@@ -36,7 +36,7 @@ Kamikaze Trees launcher - shoots moving land mines trees to the enemy.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172079072-abecd669-737e-4dbf-8806-cd540561f59a.png" width="64">   | Overview  | Physics | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172079410-898a6af6-5006-473f-b6ca-22af24d4bbb5.png" width="64"> | HP: 2000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br /> fire rate: 3 <br /> recharge: 10 sec <br /> <br /> | type: summon <br /> energy cost: 5 <br /> speed: 60 <br /> turn rate: 270 <br />
+|  <img src="https://user-images.githubusercontent.com/104906253/172079410-898a6af6-5006-473f-b6ca-22af24d4bbb5.png" width="64"> | HP: 2000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br />  range: 230 <br /> fire rate: 3 <br /> recharge: 10 sec <br /> | type: summon <br /> energy cost: 5 <br /> speed: 60 <br /> turn rate: 270 <br />
 
 **Moving Tree-Mine (Angry Tree minion)** <br />
 moving mine - destructs when touching any enemy unit to deal very high area damage .  fast and sneaky.
