@@ -159,9 +159,9 @@ Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy 
 Decoy landmine, moves to the enemy to be targeted.
 
 
-| <img src="https://user-images.githubusercontent.com/104906253/172110149-6ce9ce6b-638e-4a99-a189-ec158a1496f8.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
-| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172116523-4a456e14-90dc-4fce-a0b3-eed36905bca4.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 7 sec <br />| Max speed: 100 <br /> Acceleration: 60 <br /> Braking rate: 60 <br /> Turn rate: 240 | Vision radius: 110 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 0 <br /> max range: 0 <br />  <br /> target: Land <br /> |  <br />  <br />   <br />  |
+| <img src="https://user-images.githubusercontent.com/104906253/172110149-6ce9ce6b-638e-4a99-a189-ec158a1496f8.png" width="64">   | Overview  | Physics | Recon  | Weapon Tool  |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172116523-4a456e14-90dc-4fce-a0b3-eed36905bca4.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 7 sec <br />| Max speed: 100 <br /> Acceleration: 60 <br /> Braking rate: 60 <br /> Turn rate: 240 | Vision radius: 110 <br /> <br /> <br /> <br /> | fire rate: 0 <br /> max range: 0 <br />  <br /> target: Land <br /> |
 <img src="https://user-images.githubusercontent.com/104906253/172260849-f9d6f857-f54d-46f7-b486-aca37300dbfb.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172260854-22c6013f-c665-48df-9332-338f10f16d85.png" width="280">
 
@@ -192,9 +192,9 @@ Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy 
 Decoy landmine, moves to the enemy to be targeted.
 
 
-| <img src="https://user-images.githubusercontent.com/104906253/172110149-6ce9ce6b-638e-4a99-a189-ec158a1496f8.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
-| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172116523-4a456e14-90dc-4fce-a0b3-eed36905bca4.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 7 sec <br />| Max speed: 100 <br /> Acceleration: 60 <br /> Braking rate: 60 <br /> Turn rate: 240 | Vision radius: 110 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 0 <br /> max range: 0 <br />  <br /> target: Land <br /> |  <br />  <br />   <br />  |
+| <img src="https://user-images.githubusercontent.com/104906253/172110149-6ce9ce6b-638e-4a99-a189-ec158a1496f8.png" width="64">   | Overview  | Physics | Recon  | Weapon Tool  |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172116523-4a456e14-90dc-4fce-a0b3-eed36905bca4.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 7 sec <br />| Max speed: 100 <br /> Acceleration: 60 <br /> Braking rate: 60 <br /> Turn rate: 240 | Vision radius: 110 <br /> <br /> <br /> <br /> | fire rate: 0 <br /> max range: 0 <br />  <br /> target: Land <br /> |
 <img src="https://user-images.githubusercontent.com/104906253/172262894-fe60f076-48ee-4b7b-9b59-04a4d3b6e1a2.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172262898-9706aa8d-a068-4c1e-93df-df8e09a55ffb.png" width="280">
 
