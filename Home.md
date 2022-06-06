@@ -105,7 +105,7 @@ Mobile Flying Boombots Launcher - Fires homing boombots. Attacks air. Smiles at 
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172095611-6af26162-c135-4edf-a1ae-8fe5eb72e0bd.png" width="64"> | HP: 600 <br /> Build cost: 1400 <br /> DPS: 0  <br />  <br />| Max speed: 12 <br /> Acceleration: 120 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced <br /> Bot Factory <br /> <br /> <br />| Damage: 0 (4 shots per second)<br /> max range: 220 <br /> Metal consumption: 2 per shot <br /> Ammo recharged after 32 sec <br /> target: Air|  spec: summon <br /> Type: staged <br />  velocity: 80 <br /> velocity: 400 |
 
-**Flying spider** <br />
+**Flying spider (Sakura minion)** <br />
 Air Bomb Bot - Self destructs to deal very heavy damage over a nearby area. Extremely fast.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172095538-8f0a6e46-638d-4baa-885f-670f44b962fd.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
