@@ -88,6 +88,6 @@ Long range AA laser bot. Durable. Yeah.
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | fire rate: 40 <br /> max range: 220 <br /> Target: Air <br /> <br /> | damage: 23 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
-<img src="https://user-images.githubusercontent.com/104906253/172086435-62025b63-a388-44d8-bbfa-992c4233aac9.png" width="300"> 
+<img src="https://user-images.githubusercontent.com/104906253/172088325-59d70a04-4768-4c99-af25-81c2adadc072.png" width="300"> 
 
 
