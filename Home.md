@@ -74,6 +74,6 @@ Medium range, ultra fast shooting bot. Medium health and speed. Shoots surface t
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | fire rate: 10 <br /> max range: 130 <br /> Target: Land and sea <br /> <br /> | damage: 78 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
-<img src="https://user-images.githubusercontent.com/104906253/172083792-9ed0eab9-c21e-49ca-8412-c84722a30683.png" width="300"> 
+<img src="https://user-images.githubusercontent.com/104906253/172086435-62025b63-a388-44d8-bbfa-992c4233aac9.png" width="300"> 
 
 
