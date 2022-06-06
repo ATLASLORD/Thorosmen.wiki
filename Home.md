@@ -47,6 +47,6 @@ Big Sniper - Good against high health units. OOF damage. Slow rate of fire. Atta
 | :--- | :--- |
 | fire rate: 0.25 <br /> max range: 220 <br /> Target: Land and sea <br /> <br /> | damage: over 9000 <br /> splash: none <br /> spec: tactical missile <br />velocity: 400 |
 
-<img src="https://user-images.githubusercontent.com/104906253/172079823-d77d715c-45b6-4abe-b0d9-d4fb286bb6c5.png" width="240"> 
+<img src="https://user-images.githubusercontent.com/104906253/172082152-7eb8ad30-9807-4c55-a7d1-144ddb3a77d2.png" width="240"> 
 
 
