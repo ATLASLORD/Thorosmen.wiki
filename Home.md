@@ -76,4 +76,18 @@ Medium range, ultra fast shooting bot. Medium health and speed. Shoots surface t
 | fire rate: 10 <br /> max range: 130 <br /> Target: Land and sea <br /> <br /> | damage: 78 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
 <img src="https://user-images.githubusercontent.com/104906253/172086435-62025b63-a388-44d8-bbfa-992c4233aac9.png" width="300"> 
 
+***
+
+**Halabib** <br />
+Long range AA laser bot. Durable. Yeah.   
+
+| <img src="https://user-images.githubusercontent.com/104906253/172087110-41efbfcd-a6c8-4cc7-aeca-a94f5bc16534.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172087469-59d66fdb-0c77-474d-914e-5228b601106e.png" width="64"> | HP: 1000 <br /> Build cost: 2500 <br /> DPS: 920  <br />  <br />| Max speed: 13 <br /> Acceleration: 50 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 120 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 40 <br /> max range: 220 <br /> Target: Air <br /> <br /> | damage: 23 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
+<img src="https://user-images.githubusercontent.com/104906253/172086435-62025b63-a388-44d8-bbfa-992c4233aac9.png" width="300"> 
+
 
