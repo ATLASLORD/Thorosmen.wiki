@@ -62,4 +62,18 @@ Shoots white holes that keep enemy far away, Ideal for turtling.
 | fire rate: 0.2 <br /> max range: 250 <br /> Target: Land and sea <br /> <br /> | damage: 0 <br /> splash: 0 <br /> spec: summon <br />velocity: 160 |
 <img src="https://user-images.githubusercontent.com/104906253/172083792-9ed0eab9-c21e-49ca-8412-c84722a30683.png" width="300"> 
 
+***
+
+**Knalha ZX** <br />
+Medium range, ultra fast shooting bot. Medium health and speed. Shoots surface targets.   
+
+| <img src="https://user-images.githubusercontent.com/104906253/172084120-c0ab3ea0-144e-4947-98e3-1efec17b5c40.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172084174-5b69fb2e-6b97-4cdf-a193-82c3723a6900.png" width="64"> | HP: 2500 <br /> Build cost: 4700 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 50 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 85 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 10 <br /> max range: 130 <br /> Target: Land and sea <br /> <br /> | damage: 78 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
+<img src="https://user-images.githubusercontent.com/104906253/172083792-9ed0eab9-c21e-49ca-8412-c84722a30683.png" width="300"> 
+
 
