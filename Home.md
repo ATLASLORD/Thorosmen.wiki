@@ -140,7 +140,7 @@ Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy 
 
 | <img src="https://user-images.githubusercontent.com/104906253/172105736-51fec8c0-9194-4d63-bd86-d79d47aceb51.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172095611-6af26162-c135-4edf-a1ae-8fe5eb72e0bd.png" width="64"> | HP: 420 <br /> Build cost: 250 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision <br /> radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory  <br /> Advanced <br /> Vehicle  <br /> Factory <br />| Damage: 0 <br /> 1.5 shots per sec <br /> max range: 200 <br /> energy cons: <br /> 5 per shot <br /> Recharge: 10 sec <br /> target: Land|  spec: summon <br /> Type: staged <br />  velocity: 80 <br />  |
+|  <img src="https://user-images.githubusercontent.com/104906253/172116435-72f1b8d7-3b06-4900-a436-bcfd1dbfedfb.png" width="64"> | HP: 420 <br /> Build cost: 250 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision <br /> radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory  <br /> Advanced <br /> Vehicle  <br /> Factory <br />| Damage: 0 <br /> 1.5 shots per sec <br /> max range: 200 <br /> energy cons: <br /> 5 per shot <br /> Recharge: 10 sec <br /> target: Land|  spec: summon <br /> Type: staged <br />  velocity: 80 <br />  |
 
 **Decoy (Donut minion)** <br />
 Decoy landmine, moves to the enemy to be targeted.
@@ -148,10 +148,11 @@ Decoy landmine, moves to the enemy to be targeted.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172110149-6ce9ce6b-638e-4a99-a189-ec158a1496f8.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172095645-ac28b7bc-4bbe-4090-b114-590ce2d8e0c9.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 7 sec <br />| Max speed: 100 <br /> Acceleration: 60 <br /> Braking rate: 60 <br /> Turn rate: 240 | Vision radius: 110 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 0 <br /> max range: 0 <br />  <br /> target: Land <br /> |  <br />  <br />   <br />  |
+|  <img src="https://user-images.githubusercontent.com/104906253/172116523-4a456e14-90dc-4fce-a0b3-eed36905bca4.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 7 sec <br />| Max speed: 100 <br /> Acceleration: 60 <br /> Braking rate: 60 <br /> Turn rate: 240 | Vision radius: 110 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 0 <br /> max range: 0 <br />  <br /> target: Land <br /> |  <br />  <br />   <br />  |
 <img src="https://user-images.githubusercontent.com/104906253/172097043-0e6b679a-0453-469b-a094-8ca403a7228d.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172097807-ae93d75d-d4cf-409f-82d8-64bcbf33c0de.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172097513-b5ad7b86-03d4-4560-a13a-aa569dbce812.png" width="280">  
+
 
 
 
