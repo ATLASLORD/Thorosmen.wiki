@@ -31,7 +31,7 @@ before attacking.
 
 ***
 
-### **ANGRY TREE** <br />
+### Angry Tree <br />
 Kamikaze Trees launcher - shoots moving land mines trees to the enemy.  
 
 | <img src="https://user-images.githubusercontent.com/104906253/172079072-abecd669-737e-4dbf-8806-cd540561f59a.png" width="64">   | Overview  | Physics | Recon  | Build by |
