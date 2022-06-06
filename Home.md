@@ -22,7 +22,9 @@ Sneaky - tp itself to the enemy
 before attacking.
 | <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon  tool | Weapon Ammo  |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="64"> | HP: 160 <br /> Build cost: 130 <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />| rate of fire: 0.25 <br />  max range: 140 
+|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="64"> | HP: 160 <br /> Build cost: 130 <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />| rate of fire: 0.25 <br />  max range: 140  
+<img src="https://user-images.githubusercontent.com/104906253/172088948-6f73280a-6ffb-4a5e-903f-5ec32efc8933.png" width="240">
+<img src="https://user-images.githubusercontent.com/104906253/172089246-c40a8fa0-edc9-453f-bbe3-72c42da0ff95.png" width="240"> 
 
 ***
 
