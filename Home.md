@@ -15,27 +15,22 @@ https://github.com/ATLASLORD/Thorosmen/raw/main/com.pa.loloares.thorosmen.zip
 <img src="https://user-images.githubusercontent.com/104906253/172067791-5b8a729a-839a-4ca1-9372-3322d1067433.png" width="400">
 <img src="https://user-images.githubusercontent.com/104906253/172069601-82701e6b-12d1-4cb2-9d90-87e81c70ddea.png" width="400">
 
-
 # THE UNITS
 ## Bots
-**spartak**
-| <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="48">   | **spartak** | Overview  | Physics | Recon  | Build by |
-| :--- | :--- | :--- | :---- | :--- | :--- |
-|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="48"> | Sneaky - tp itself to the enemy <br /> before attacking. <br /> <br /> <br />  | HP: 160 <br /> Build cost: 130 metal <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />|
-
-| Weapon  tool | Ammo  |
-| :-  | :-  |
-| HP: 10 <br /> aa |
-
-***
 **SPARTAK** <br />
 Sneaky - tp itself to the enemy
 before attacking.
-| <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="48">   | Overview  | Physics | Recon  | Build by | Weapon  tool | Weapon Ammo  |
+| <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon  tool | Weapon Ammo  |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="48"> | HP: 160 <br /> Build cost: 130 <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />| rate of fire: 0.25 <br />  max range: 140 
+|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="64"> | HP: 160 <br /> Build cost: 130 <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />| rate of fire: 0.25 <br />  max range: 140 
 
+***
 
+**ANGRY TREE** <br />
+Kamikaze Trees launcher - shoots moving land mines trees to the enemy.  
 
-
+| <img src="https://user-images.githubusercontent.com/104906253/172079072-abecd669-737e-4dbf-8806-cd540561f59a.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172079410-898a6af6-5006-473f-b6ca-22af24d4bbb5.png" width="64"> | HP: 2000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
+<img src="https://user-images.githubusercontent.com/104906253/172079823-d77d715c-45b6-4abe-b0d9-d4fb286bb6c5.png" width="240"> 
 
