@@ -135,6 +135,22 @@ Mobile Anti Nuke - Protect your army from impending doom. Heavy, but flies someh
 
 ## Vehicules
 
+**Baby Donut** <br />
+Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy units.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172105736-51fec8c0-9194-4d63-bd86-d79d47aceb51.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172095611-6af26162-c135-4edf-a1ae-8fe5eb72e0bd.png" width="64"> | HP: 420 <br /> Build cost: 250 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory  <br /> Advanced <br /> Vehicle Factory <br /> <br />| Damage: 0 (4 shots per second)<br /> max range: 220 <br /> Metal consumption: 2 per shot <br /> Ammo recharged after 32 sec <br /> target: Air|  spec: summon <br /> Type: staged <br />  velocity: 80 <br /> velocity: 400 |
+
+**Flying spider (Sakura minion)** <br />
+Air Bomb Bot - Self destructs to deal very heavy damage over a nearby area. Extremely fast.
+
+| <img src="https://user-images.githubusercontent.com/104906253/172105736-51fec8c0-9194-4d63-bd86-d79d47aceb51.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172095645-ac28b7bc-4bbe-4090-b114-590ce2d8e0c9.png" width="64"> | HP: 10 <br /> Build cost: 45 <br /> DPS: 920  <br />  life duration: 10 sec <br />| Max speed: 90 <br /> Acceleration: 120 <br /> Braking rate: 30 <br /> Turn rate: 270 | Vision radius: 150 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 10 <br /> max range: 15 <br /> self destruct <br /> target: Air<br /> | spec: pbaoe <br /> Damage: 500 <br />  splash radius: 120 <br />  |
+<img src="https://user-images.githubusercontent.com/104906253/172097043-0e6b679a-0453-469b-a094-8ca403a7228d.png" width="280">
+<img src="https://user-images.githubusercontent.com/104906253/172097807-ae93d75d-d4cf-409f-82d8-64bcbf33c0de.png" width="280">
+<img src="https://user-images.githubusercontent.com/104906253/172097513-b5ad7b86-03d4-4560-a13a-aa569dbce812.png" width="280">  
 
 
 
