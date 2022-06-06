@@ -59,7 +59,7 @@ Shoots white holes that keep enemy far away, Ideal for turtling.
 
 | Weapon Tool  | Ammo |
 | :--- | :--- |
-| fire rate: 0.2 <br /> max range: 250 <br /> Target: Land and sea <br /> <br /> | damage: 0 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
+| fire rate: 0.2 <br /> max range: 250 <br /> Target: Land and sea <br /> <br /> | damage: 0 <br /> splash: 0 <br /> spec: summon <br />velocity: 160 |
 <img src="https://user-images.githubusercontent.com/104906253/172083792-9ed0eab9-c21e-49ca-8412-c84722a30683.png" width="300"> 
 
 
