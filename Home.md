@@ -153,6 +153,20 @@ Decoy landmine, moves to the enemy to be targeted.
 <img src="https://user-images.githubusercontent.com/104906253/172097807-ae93d75d-d4cf-409f-82d8-64bcbf33c0de.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172097513-b5ad7b86-03d4-4560-a13a-aa569dbce812.png" width="280">  
 
+***
+
+**Stuart** <br />
+Flame Tank - Extended range, heavy armored vehicle. 
+
+| <img src="https://user-images.githubusercontent.com/104906253/172119596-933fe9f4-3a4a-4bc1-b7a6-67fe4202c4c1.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172087469-59d66fdb-0c77-474d-914e-5228b601106e.png" width="64"> | HP: 900 <br /> Build cost: 500 <br /> DPS: 920  <br />  <br />| Max speed: 8 <br /> Acceleration: 100 <br /> Braking rate: 50 <br /> Turn rate: 90 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 40 <br /> max range: 220 <br /> Target: Air <br /> <br /> | damage: 23 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
+<img src="https://user-images.githubusercontent.com/104906253/172088325-59d70a04-4768-4c99-af25-81c2adadc072.png" width="300">
+
 
 
 
