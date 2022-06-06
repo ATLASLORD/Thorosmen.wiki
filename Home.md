@@ -16,7 +16,7 @@ https://github.com/ATLASLORD/Thorosmen/raw/main/com.pa.loloares.thorosmen.zip
 
 # THE UNITS
 ## Bots
-**SPARTAK** <br />
+###**SPARTAK** <br />
 Sneaky - tp itself to the enemy
 before attacking.
 | <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -31,7 +31,7 @@ before attacking.
 
 ***
 
-**ANGRY TREE** <br />
+###**ANGRY TREE** <br />
 Kamikaze Trees launcher - shoots moving land mines trees to the enemy.  
 
 | <img src="https://user-images.githubusercontent.com/104906253/172079072-abecd669-737e-4dbf-8806-cd540561f59a.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -41,7 +41,7 @@ Kamikaze Trees launcher - shoots moving land mines trees to the enemy.
 
 ***
 
-**Gil-F** <br />
+###**Gil-F** <br />
 Big Sniper - Good against high health units. OOF damage. Slow rate of fire. Attacks land and sea targets..  
 
 | <img src="https://user-images.githubusercontent.com/104906253/172080611-eb5e11d6-741e-4524-829e-50296088ee36.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -55,7 +55,7 @@ Big Sniper - Good against high health units. OOF damage. Slow rate of fire. Atta
 
 ***
 
-**Kamechamecha** <br />
+###**Kamechamecha** <br />
 Shoots white holes that keep enemy far away, Ideal for turtling.  
 
 | <img src="https://user-images.githubusercontent.com/104906253/172083242-603a83e2-6026-4c48-b201-2527d1848dae.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -69,7 +69,7 @@ Shoots white holes that keep enemy far away, Ideal for turtling.
 
 ***
 
-**Knalha ZX** <br />
+###**Knalha ZX** <br />
 Medium range, ultra fast shooting bot. Medium health and speed. Shoots surface targets.   
 
 | <img src="https://user-images.githubusercontent.com/104906253/172084120-c0ab3ea0-144e-4947-98e3-1efec17b5c40.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -83,7 +83,7 @@ Medium range, ultra fast shooting bot. Medium health and speed. Shoots surface t
 
 ***
 
-**Halabib** <br />
+###**Halabib** <br />
 Long range AA laser bot. Durable. Yeah.   
 
 | <img src="https://user-images.githubusercontent.com/104906253/172087110-41efbfcd-a6c8-4cc7-aeca-a94f5bc16534.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -97,7 +97,7 @@ Long range AA laser bot. Durable. Yeah.
 
 ***
 
-**Sakura** <br />
+###**Sakura** <br />
 Mobile Flying Boombots Launcher - Fires homing boombots. Attacks air. Smiles at the enemy.  
 
 | <img src="https://user-images.githubusercontent.com/104906253/172093522-9140b1aa-e4b4-4299-a0bd-18e67a01f4ce.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
@@ -118,7 +118,7 @@ Air Bomb Bot - Self destructs to deal very heavy damage over a nearby area. Extr
 ***
 
 
-**Toblerone** <br />
+###**Toblerone** <br />
 Mobile Anti Nuke - Protect your army from impending doom. Heavy, but flies somehow. Long and expensive reload time. Can carry one ammo.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172099321-cd60123d-c548-4c10-ba29-37303b5779c8.png" width="64">   | Overview  | Physics | Recon  | Build by |
@@ -135,7 +135,7 @@ Mobile Anti Nuke - Protect your army from impending doom. Heavy, but flies someh
 
 ## Vehicules
 
-**Baby Donut** <br />
+###**Baby Donut** <br />
 Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy units.  
 
 | <img src="https://user-images.githubusercontent.com/104906253/172105736-51fec8c0-9194-4d63-bd86-d79d47aceb51.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
@@ -155,7 +155,7 @@ Decoy landmine, moves to the enemy to be targeted.
 
 ***
 
-**Stuart** <br />
+###**Stuart** <br />
 Flame Tank - Extended range, heavy armored vehicle. 
 
 | <img src="https://user-images.githubusercontent.com/104906253/172119596-933fe9f4-3a4a-4bc1-b7a6-67fe4202c4c1.png" width="64">   | Overview  | Physics | Recon  | Build by |
