@@ -9,7 +9,6 @@ Players that search new ways to annihilate the enemy will be entertained for sur
 Github link
 https://github.com/ATLASLORD/Thorosmen/raw/main/com.pa.loloares.thorosmen.zip
 
-
 ***
 
 <img src="https://user-images.githubusercontent.com/104906253/172067791-5b8a729a-839a-4ca1-9372-3322d1067433.png" width="400">
@@ -112,6 +111,5 @@ Air Bomb Bot - Self destructs to deal very heavy damage over a nearby area. Extr
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172095645-ac28b7bc-4bbe-4090-b114-590ce2d8e0c9.png" width="64"> | HP: 10 <br /> Build cost: 45 <br /> DPS: 920  <br />  life duration: 10 sec <br />| Max speed: 90 <br /> Acceleration: 120 <br /> Braking rate: 30 <br /> Turn rate: 270 | Vision radius: 150 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 10 <br /> max range: 15 <br /> self destruct <br /> target: Air<br /> | spec: pbaoe <br /> Damage: 500 <br />  splash radius: 120 <br />  |
 <img src="https://user-images.githubusercontent.com/104906253/172097043-0e6b679a-0453-469b-a094-8ca403a7228d.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172097046-2d95d7ee-0859-43bd-981a-96571a5461a8.png" width="300">  
-
+<img src="https://user-images.githubusercontent.com/104906253/172097294-b3bf5982-4cf6-4290-8805-4289b307c390.png" width="300">  
 
