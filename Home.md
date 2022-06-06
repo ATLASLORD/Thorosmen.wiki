@@ -48,4 +48,18 @@ Big Sniper - Good against high health units. OOF damage. Slow rate of fire. Atta
 | fire rate: 0.25 <br /> max range: 220 <br /> Target: Land and sea <br /> <br /> | damage: over 9000 <br /> splash: none <br /> spec: tactical missile <br />velocity: 400 |
 <img src="https://user-images.githubusercontent.com/104906253/172082568-ae1b6c0e-0258-4ec2-a23c-11c4ae4bce78.png" width="240"> 
 
+***
+
+**Kamechamecha** <br />
+Shoots white holes that keep enemy far away, Ideal for turtling.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172083242-603a83e2-6026-4c48-b201-2527d1848dae.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172083313-93dbbf4f-2cf5-4b90-a1e9-6b07b95504dd.png" width="64"> | HP: 5000 <br /> Build cost: 8000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: 180 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 0.2 <br /> max range: 250 <br /> Target: Land and sea <br /> <br /> | damage: 0 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
+<img src="https://user-images.githubusercontent.com/104906253/172083792-9ed0eab9-c21e-49ca-8412-c84722a30683.png" width="240"> 
+
 
