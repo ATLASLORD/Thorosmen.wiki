@@ -140,7 +140,7 @@ Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy 
 
 | <img src="https://user-images.githubusercontent.com/104906253/172105736-51fec8c0-9194-4d63-bd86-d79d47aceb51.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172095611-6af26162-c135-4edf-a1ae-8fe5eb72e0bd.png" width="64"> | HP: 420 <br /> Build cost: 250 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory  <br /> Advanced <br /> Vehicle  <br /> Factory <br />| Damage: 0 <br /> (1.5 shots per sec)<br /> max range: 200 <br /> energy consumption: <br /> 5 per shot <br /> Ammo recharged <br /> after 10 sec <br /> target: Land|  spec: summon <br /> Type: staged <br />  velocity: 80 <br />  |
+|  <img src="https://user-images.githubusercontent.com/104906253/172095611-6af26162-c135-4edf-a1ae-8fe5eb72e0bd.png" width="64"> | HP: 420 <br /> Build cost: 250 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory  <br /> Advanced <br /> Vehicle  <br /> Factory <br />| Damage: 0 <br /> 1.5 shots per sec <br /> max range: 200 <br /> energy consumption: <br /> 5 per shot <br /> Ammo recharged <br /> after 10 sec <br /> target: Land|  spec: summon <br /> Type: staged <br />  velocity: 80 <br />  |
 
 **Decoy (Donut minion)** <br />
 Decoy landmine, moves to the enemy to be targeted.
