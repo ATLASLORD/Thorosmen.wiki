@@ -16,7 +16,7 @@ https://github.com/ATLASLORD/Thorosmen/raw/main/com.pa.loloares.thorosmen.zip
 
 # THE UNITS
 ## Bots
-### **SPARTAK** <br />
+### Spartak <br />
 Sneaky - tp itself to the enemy
 before attacking.
 | <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="64">   | Overview  | Physics | Recon  | Build by |
