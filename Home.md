@@ -31,13 +31,10 @@ https://github.com/ATLASLORD/Thorosmen/raw/main/com.pa.loloares.thorosmen.zip
 **SPARTAK** <br />
 Sneaky - tp itself to the enemy
 before attacking.
-| <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="48">   | Overview  | Physics | Recon  | Build by |
-| :--- | :--- | :---- | :--- | :--- |
-|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="48"> | HP: 160 <br /> Build cost: 130 <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />|
+| <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172068540-689a9db5-8609-40be-94f6-c55edd58a579.png" width="48">   | Overview  | Physics | Recon  | Build by | Weapon  tool | Weapon Ammo  | Weapon2  tool | Weapon2 Ammo  |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |:--- | :--- |
+|  <img style="vertical-align:top" src="https://user-images.githubusercontent.com/104906253/172069848-6c333428-0cd5-4964-8ed9-19052e321cf9.png" width="48"> | HP: 160 <br /> Build cost: 130 <br />  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 200 <br /> <br /> <br /> <br /> | Bot Factory <br /> Advanced Bot Factory <br /> <br /> <br />| rate of fire: 0.25 <br />  max range: 140 
 
-| Weapon  tool | Ammo  |
-| :-  | :-  |
-| HP: 10 <br /> aa |
 
 
 
