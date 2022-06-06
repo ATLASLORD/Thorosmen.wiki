@@ -94,6 +94,23 @@ Long range AA laser bot. Durable. Yeah.
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | fire rate: 40 <br /> max range: 220 <br /> Target: Air <br /> <br /> | damage: 23 <br /> splash: 0 <br /> spec: summon <br />velocity: 400 |
-<img src="https://user-images.githubusercontent.com/104906253/172088325-59d70a04-4768-4c99-af25-81c2adadc072.png" width="300"> 
+<img src="https://user-images.githubusercontent.com/104906253/172088325-59d70a04-4768-4c99-af25-81c2adadc072.png" width="300">
+
+***
+
+**Sakura** <br />
+Mobile Flying Boombots Launcher - Fires homing boombots. Attacks air. Smiles at the enemy.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172093522-9140b1aa-e4b4-4299-a0bd-18e67a01f4ce.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172095611-6af26162-c135-4edf-a1ae-8fe5eb72e0bd.png" width="64"> | HP: 600 <br /> Build cost: 1400 <br /> DPS: 0  <br />  <br />| Max speed: 12 <br /> Acceleration: 120 <br /> Braking rate: -1 <br /> Turn rate: 720 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br />  <br /> <br /> <br />| Damage: 0 (4 shots per second)<br /> max range: 220 <br /> Metal consumption: 2 per shot <br /> Ammo recharged after 32 sec <br /> target: Air|  Type: staged <br />  velocity: 80 <br /> spec: summon <br />velocity: 400 |
+
+**Flying spider** <br />
+Air Bomb Bot - Self destructs to deal very heavy damage over a nearby area. Extremely fast.
+
+| <img src="https://user-images.githubusercontent.com/104906253/172095538-8f0a6e46-638d-4baa-885f-670f44b962fd.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172095645-ac28b7bc-4bbe-4090-b114-590ce2d8e0c9.png" width="64"> | HP: 10 <br /> Build cost: 45 <br /> DPS: 920  <br />  life duration: 10 sec <br />| Max speed: 90 <br /> Acceleration: 120 <br /> Braking rate: 30 <br /> Turn rate: 270 | Vision radius: 150 <br /> <br /> <br /> <br /> | <br />  <br /> <br /> <br />| fire rate: 10 <br /> max range: 15 <br /> self destruct <br /> target: Air<br /> |  Damage: 500 <br />  splash radius: 120 <br /> spec: pbaoe <br /> |
+<img src="https://user-images.githubusercontent.com/104906253/172088325-59d70a04-4768-4c99-af25-81c2adadc072.png" width="300">  
 
 
