@@ -391,15 +391,15 @@ Giant Bulldozer. Crushes Everything. OOF damage. High. Crushes Mines.
 ***
 
 ### **Flying Potato** <br />
-Giant Bulldozer. Crushes Everything. OOF damage. High. Crushes Mines.
+Big balloon airship, shoots enormous amont of homing projectiles to land and air units, Slower than winter. Ideal for turtles.  
 
-| <img src="https://user-images.githubusercontent.com/104906253/172306711-63dc6798-339f-4737-9ea7-c4409193d183.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| <img src="https://user-images.githubusercontent.com/104906253/172308504-7d0e9fdf-b5c3-444c-a001-e3ef2d76e47b.png" width="64">   | Overview  | Physics | Recon  | Build by |
 | :--- | :--- | :---- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172306582-52676f6f-3688-4c5b-8576-46b76d474bf1.png" width="64"> | HP: 900 <br /> Build cost: 10000 <br /> DPS: F  <br />  <br />| Max speed: 12 <br /> Acceleration: 70 <br /> Braking rate: 70 <br /> Turn rate: 60 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Vehicle Factory <br /> Advanced Fabber  <br /> <br /> <br />|
+|  <img src="https://user-images.githubusercontent.com/104906253/172308632-985bf195-f6d8-4dd4-889f-f76fcfabd52d.png" width="64"> | HP: 15000 <br /> Build cost: 15000 <br /> DPS: F  <br />  <br />| Max speed: 10 <br /> Acceleration: 5 <br /> Braking rate: 30 <br /> Turn rate: 30 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Air Factory <br /> Advanced Fabber  <br /> <br /> <br />|
 
-| Weapon Tool  | Ammo |
-| :--- | :--- |
-| fire rate: 50 <br /> max range: 45 <br /> Target: Land <br /> <br /> | damage: 2000 <br /> splash radius: 30 <br /> spec: pbaoe <br />  |
+| Weapon Tool  | Ammo | Ammo Death |
+| :--- | :--- | :--- |
+| fire rate: 15 <br /> max range: 100 <br /> Target: Land, Air <br /> <br /> | damage: 80 <br /> splash damage: 40 <br /> splash radius: 20  <br /> spec: tactical missile | Damage: 300 <br /> Splash damage: 100 <br /> Splash radius: 120 <br /> spec: pbaoe |
 <img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">
 
 ***
