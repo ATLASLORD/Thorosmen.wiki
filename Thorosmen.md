@@ -244,7 +244,7 @@ Laser Tank - long range, medium damage. Attacks air and surface targets. Low hea
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | Fire rate: 0.65 <br /> Max range: 210 <br /> Target: Land Air <br /> <br /> | Damage: 180 <br /> Splash damage: 30 <br /> Splash radius: 20 <br /> Velocity: 800 |
-<img src="https://user-images.githubusercontent.com/104906253/172281901-e491f04a-14c3-4392-9851-b8a6f31df787.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172281901-e491f04a-14c3-4392-9851-b8a6f31df787.png" width="240">
 <img src="https://user-images.githubusercontent.com/104906253/172281905-07530149-ceeb-4000-97cd-51d7ad7e3af7.png" width="300">
 
 
