@@ -359,3 +359,36 @@ I remember reading an old sailor's proverb: Piss on wildfire and your cock burns
 
 ***
 
+### **Toblerone** <br />
+Mobile Anti Nuke - Protect your army from impending doom. Heavy, but flies somehow. Long and expensive reload time. Can carry one ammo.
+
+| <img src="https://user-images.githubusercontent.com/104906253/172099321-cd60123d-c548-4c10-ba29-37303b5779c8.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172098113-12111cf6-16dd-4f38-9d8e-fdaf0d3d9c3b.png" width="64"> | HP: 15000 <br /> Build cost: 15000 <br /> DPS: 0  <br />  <br />| Max speed: 12 <br /> Acceleration: 120 <br /> Braking rate: 20 <br /> Turn rate: 500 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Bot Factory <br /> Advanced Fabber <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 40 <br /> max range: 200 <br /> Target: Air <br /> <br /> | charged: false <br /> metal cost: 5000 per shot <br /> recharge time: 42 sec <br /> velocity: 1500 |
+<img src="https://user-images.githubusercontent.com/104906253/172099214-8a6152ed-3e21-4603-99eb-f156f09711f0.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172099216-6caabaf8-c449-45d8-b11b-0981f199458d.png" width="300">  
+<br />  
+<br />  
+
+***
+
+### **Lawnmower** <br />
+Flame Tank - Extended range, heavy armored vehicle. 
+
+| <img src="https://user-images.githubusercontent.com/104906253/172119596-933fe9f4-3a4a-4bc1-b7a6-67fe4202c4c1.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172258471-09912c6f-da38-45bb-bb3e-77483b381d28.png" width="64"> | HP: 900 <br /> Build cost: 500 <br /> DPS: 460  <br />  <br />| Max speed: 8 <br /> Acceleration: 100 <br /> Braking rate: 50 <br /> Turn rate: 90 | Vision radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory <br />  Advanced Vehicle Factory <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 4 <br /> max range: 34 <br /> Target: Land <br /> <br /> | damage: 115 <br /> splash: 0 <br /> spec: beam <br />  |
+<img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">
+
+***
+
+
+
