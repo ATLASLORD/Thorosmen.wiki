@@ -232,5 +232,19 @@ Moving shield - Basic regen shield vehicle.
 | energy cons: 1500 per shot <br /> max range: 125 <br /> ammo full recharge : 36 sec <br /> stored ammo: 24 | Type: beam <br /> Target: anti antity <br />  <br />  <br /> |
 <img src="https://user-images.githubusercontent.com/104906253/172271918-053ebb70-c830-4811-80ad-13cb4ae4cf48.png" width="300">
 
+***
+
+### **Prado** <br />
+Laser Tank - long range, medium damage. Attacks air and surface targets. Low health".  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172279922-d4b46408-7bdf-47dd-b6e8-eaa0af5f0d08.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172280025-0cb05b72-030c-4ba3-a843-4e4f243fc241.png" width="64"> | HP: 270 <br /> Build cost: 1650 <br /> DPS: 154  <br />  <br />| Max speed: 10 <br /> Acceleration: 200 <br /> Braking rate: 70 <br /> Turn rate: 60 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Vehicle Factory <br /> <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 0.65 <br /> max range: 210 <br /> target: Land Air <br />  | Type: bullet <br /> damage: 180 <br /> splash damage: 30 <br /> splash radius: 20 <br /> velocity: 800 |
+<img src="https://user-images.githubusercontent.com/104906253/172271918-053ebb70-c830-4811-80ad-13cb4ae4cf48.png" width="300">
+
 
 
