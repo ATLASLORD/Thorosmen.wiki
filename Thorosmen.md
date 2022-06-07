@@ -260,6 +260,6 @@ Tanky Tank. Medium-long range, lots of health. Medium-high damage with a big dam
 | :--- | :--- |
 | Fire rate: 0.25 <br /> Max range: 190 <br /> Target: Land <br /> <br /> | Damage: 1350 <br /> Splash damage: 130 <br /> Splash radius: 40 <br /> Velocity: 450 |
 <img src="https://user-images.githubusercontent.com/104906253/172284371-1ed80c56-5b54-409e-9403-ed8e4ee92ab2.png" width="220">
-<img src="https://user-images.githubusercontent.com/104906253/172284374-ef2ed737-9f61-4371-8bff-0e0c91570115.png" width="280">
+<img src="https://user-images.githubusercontent.com/104906253/172284374-ef2ed737-9f61-4371-8bff-0e0c91570115.png" width="290">
 
 
