@@ -306,7 +306,7 @@ Long range UFO unit. Durable, slow and equiped with two laser cannons. Attacks a
 | :--- | :--- |
 | fire rate: 4 <br /> max range: 180 <br /> Target: Land, Air <br /> <br /> |  damage: 40 <br /> splash damage: 30 <br /> splash radius: 5 <br /> velocity: 800  |
 <img src="https://user-images.githubusercontent.com/104906253/172323865-618cae88-dc1d-425a-a4d1-e015bc76cf1a.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172323869-b4bd87e1-8d56-4b7a-80aa-0a13c79614e0.png" width="260">
+<img src="https://user-images.githubusercontent.com/104906253/172323869-b4bd87e1-8d56-4b7a-80aa-0a13c79614e0.png" width="300">
 
 ***
 
