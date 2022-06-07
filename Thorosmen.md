@@ -409,6 +409,6 @@ Medium range straight shot cannon. Vulnerable to side attacks. Shoots air and su
 
 | <img src="https://user-images.githubusercontent.com/104906253/172312826-fde5606c-8ea3-455f-86e9-cc0eb8ca70a5.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172312959-af26aab9-c439-4ee4-91c1-85b020da8c7f.png" width="64"> | HP: 1000 <br /> Build cost: 1490 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Fabber <br />  <br /> <br /> <br />| Fire rate: 0.8 <br />  range: 250 <br />  <br />  <br /> | Damage:  200 <br /> Splash damage: 20 <br /> Splash damage radius: 18, full: 10 <br /> Velocity: 1000 <br /> 
+|  <img src="https://user-images.githubusercontent.com/104906253/172312959-af26aab9-c439-4ee4-91c1-85b020da8c7f.png" width="64"> | HP: 1000 <br /> Build cost: 1490 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Fabber <br />  <br /> <br /> <br />| Fire rate: 0.8 <br />  range: 250 <br />  <br />  <br /> | Damage:  200 radius: 10 <br /> Splash damage: 20 <br /> Splash damage radius: 18 <br /> Velocity: 1000 <br /> 
 
 
