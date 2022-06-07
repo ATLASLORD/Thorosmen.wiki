@@ -305,8 +305,8 @@ Long range UFO unit. Durable, slow and equiped with two laser cannons. Attacks a
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | fire rate: 4 <br /> max range: 180 <br /> Target: Land, Air <br /> <br /> |  damage: 40 <br /> splash damage: 30 <br /> splash radius: 5 <br /> velocity: 800  |
-<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+<img src="https://user-images.githubusercontent.com/104906253/172323865-618cae88-dc1d-425a-a4d1-e015bc76cf1a.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172323869-b4bd87e1-8d56-4b7a-80aa-0a13c79614e0.png" width="260">
 
 ***
 
@@ -317,8 +317,7 @@ Heavy advanced air transport able to carry the Commander, Manhattans or Titans. 
 | :--- | :--- | :---- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172298233-da2a0d58-62f9-4d54-b117-64b3c36d3c1a.png" width="64"> | HP: 800 <br /> Build cost: 5000 <br /> DPS: 0  <br />  <br />| Max speed: 40 <br /> Acceleration: 30 <br /> Braking rate: 20 <br /> Turn rate: 180 | Vision radius: 70 <br /> <br /> <br /> <br /> | Advanced Air Factory <br />  <br /> <br /> <br />|
 
-<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">  
+<img src="https://user-images.githubusercontent.com/104906253/172324293-fc2c7842-c204-42ad-b97e-ed0ed76d441f.png" width="300">
 
 ## SEMI-TITANS
 
@@ -332,8 +331,7 @@ Semi titan jammer unit. Has a built in radar and makes nearby units invisible to
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | fire rate: 0 <br /> max range: 0 <br /> Target: Land <br /> <br /> |  damage: 300 <br /> splash damage: 300 <br /> splash radius: 40  full: 20<br /> damage allies  |
-<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+<img src="https://user-images.githubusercontent.com/104906253/172324452-8f92d7f3-1174-44f0-979e-ba6b1d579dea.png" width="300">
 
 ***
 
@@ -352,8 +350,8 @@ I remember reading an old sailor's proverb: Piss on wildfire and your cock burns
 | :--- | :--- | :---- | :--- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172116523-4a456e14-90dc-4fce-a0b3-eed36905bca4.png" width="64"> | HP: 10 <br /> Build cost: 5 <br /> DPS: 920  <br />  life duration: 10 sec <br />| Max speed: 50 <br /> Acceleration: 40 <br /> Braking rate: 60 <br /> Turn rate: 200 | Vision radius: <br /> 110 <br /> <br /> <br /> | self destruct <br /> range: 6  <br /> target: Land <br />  <br /> | spec: pbaoe <br /> Damage: 500 <br /> splash radius: 11 <br />  |
 
-<img src="https://user-images.githubusercontent.com/104906253/172079823-d77d715c-45b6-4abe-b0d9-d4fb286bb6c5.png" width="240"> 
-<img src="https://user-images.githubusercontent.com/104906253/172264398-9fb6260a-3a10-4564-a625-cca2b7bf8678.png" width="300"> 
+<img src="https://user-images.githubusercontent.com/104906253/172324610-852c802b-7e06-4f70-952d-642c7bee97aa.png" width="240"> 
+<img src="https://user-images.githubusercontent.com/104906253/172324604-a760598c-57b1-40b6-8b35-43f0c43e2c9a.png" width="300"> 
 
 
 
