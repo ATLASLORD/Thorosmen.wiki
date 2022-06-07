@@ -279,3 +279,18 @@ A Destroyer, but it flies... Only attacks air.
 <img src="https://user-images.githubusercontent.com/104906253/172290525-9b58a6b9-dfed-465f-89e3-55251e7d8f54.png" width="300">
 
 ***
+
+### **Banana** <br />
+Flying bananas are real. Flying submarine, high range, low damage. Attacks land and air targets.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172292928-da492472-400e-4d0a-96de-96e987793a02.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172292817-42211d78-925a-4784-a5c0-45bfc4c4658e.png" width="64"> | HP: 1200 <br /> Build cost: 2200 <br /> DPS: 0  <br />  <br />| Max speed: 60 <br /> Acceleration: 90 <br /> Braking rate: 30 <br /> Turn rate: 270 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Air Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 5 <br /> max range: 150 <br /> Target: Land, Air <br /> <br /> | Type: Tactical missile <br /> damage: 25 <br /> splash: 0 <br /> velocity: 140  |
+<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="300">
+
+***
