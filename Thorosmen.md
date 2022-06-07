@@ -321,3 +321,18 @@ Heavy advanced air transport able to carry the Commander, Manhattans or Titans. 
 <img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">  
 
 ## SEMI-TITANS
+
+### **Pap** <br />
+Semi titan jammer unit. Has a built in radar and makes nearby units invisible to enemy radars. Durable.    
+
+| <img src="https://user-images.githubusercontent.com/104906253/172301108-0b4f036f-3810-40d9-8511-8bf111e04592.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172301257-415e9d18-c30c-48ff-8ca4-6c8908061410.png" width="64"> | HP: 8300 <br /> Build cost: 10000 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 50 <br /> Braking rate: -1 <br /> Turn rate: 100 | Vision radius: 230 <br /> radar jammer: 250 <br /> radar: 500 <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 0 <br /> max range: 0 <br /> Target: Land, Air <br /> <br /> |  damage: 300 <br /> splash damage: 300 <br /> splash radius: 40  full: 20<br /> damage allies  |
+<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+
+***
