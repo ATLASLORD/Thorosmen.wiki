@@ -294,3 +294,30 @@ Flying bananas are real. Flying submarine, high range, low damage. Attacks land 
 <img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
 
 ***
+
+### **Binho** <br />
+Long range UFO unit. Durable, slow and equiped with two laser cannons. Attacks air and surface targets. Can load commander units and move among planets.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172297113-6e845189-0e02-4682-a3a7-7d3c780ea974.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172297196-94df581d-7d1d-4d27-9694-1ed84e1eac83.png" width="64"> | HP: 5150 <br /> Build cost: 6200 <br /> DPS: 160  <br />  <br />| Max speed: 22 <br /> Acceleration: 15 <br /> Braking rate: 40 <br /> Turn rate: 45 | Vision radius: 200 <br /> <br /> <br /> <br /> | Advanced Air Factory <br />  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 4 <br /> max range: 180 <br /> Target: Land, Air <br /> <br /> |  damage: 40 <br /> splash damage: 30 <br /> splash radius: 5 <br /> velocity: 800  |
+<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+
+***
+
+### **Thorondor** <br />
+Heavy advanced air transport able to carry the Commander, Manhattans or Titans. slower than pelican.      
+
+| <img src="https://user-images.githubusercontent.com/104906253/172298127-d20145dc-38bb-4c21-9499-c2d9649ea969.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172298233-da2a0d58-62f9-4d54-b117-64b3c36d3c1a.png" width="64"> | HP: 800 <br /> Build cost: 5000 <br /> DPS: 0  <br />  <br />| Max speed: 40 <br /> Acceleration: 30 <br /> Braking rate: 20 <br /> Turn rate: 180 | Vision radius: 70 <br /> <br /> <br /> <br /> | Advanced Air Factory <br />  <br /> <br /> <br />|
+
+<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+
+***
