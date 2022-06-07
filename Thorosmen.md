@@ -427,6 +427,17 @@ High damage single shot weapon. Attacks orbital and air targets and intercepts d
 
 | <img src="https://user-images.githubusercontent.com/104906253/172316161-cf33c266-b3dc-47fd-aa40-07d2652c35b6.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172316339-04907669-9535-4923-a098-48b9c85f8cda.png" width="64"> | HP: 2000 <br /> Build cost: 7000 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />| Energy cons: 500 <br /> Full recharge: 25 sec  <br /> Ammo stock: 1 <br /> range: 400 <br /> | Damage:  5000 radius: 30 <br /> Splash damage: 500 <br /> Splash damage radius: 100 <br /> Velocity: 1000 <br /> 
+|  <img src="https://user-images.githubusercontent.com/104906253/172316339-04907669-9535-4923-a098-48b9c85f8cda.png" width="64"> | HP: 2000 <br /> Build cost: 7000 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />| Energy cons: 500 <br /> Full recharge: 25 sec  <br /> Ammo stock: 1 <br /> range: 400 <br /> | Damage:  5000 radius: 30 <br /> Splash damage: 500 <br /> Splash damage radius: 100 <br /> Velocity: 1000 <br />  
+
+
+***
+
+### Nukins <br />
+High damage single shot weapon. Attacks orbital and air targets and intercepts drop pods. NEEDS TO BE CONTROLLED MANUALLY.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172316161-cf33c266-b3dc-47fd-aa40-07d2652c35b6.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172317926-d7d8007a-a0b8-4ad9-a226-76d3dfc04fd3.png" width="64"> | HP: 15000 <br /> Build cost: 60000 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />| Fire rate: 0.07 <br /> Ammo energy use: 37500  <br /> Full recharge: 15 sec <br /> range: 600 <br /> | Damage: 33000 radius: 125 <br /> Splash damage: 33000 <br /> Splash damage radius: 150 <br /> Velocity: 200 <br /> 
+
 
 
