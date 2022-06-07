@@ -15,7 +15,7 @@ https://github.com/ATLASLORD/Thorosmen/archive/refs/heads/main.zip
 <img src="https://user-images.githubusercontent.com/104906253/172069601-82701e6b-12d1-4cb2-9d90-87e81c70ddea.png" width="400">
 
 # THE UNITS
-## Bots
+## BOTS
 ### Spartak <br />
 Sneaky - tp itself to the enemy
 before attacking.
@@ -146,7 +146,7 @@ Mobile Anti Nuke - Protect your army from impending doom. Heavy, but flies someh
 <br />  
 <br />  
 
-## Vehicles
+## VEHICLES
 
 ### **Baby Donut** <br />
 Little Decoy flare hover donut - shoots harmless projectiles to mesmerize enemy units.  
@@ -263,7 +263,7 @@ Tanky Tank. Medium-long range, lots of health. Medium-high damage with a big dam
 <img src="https://user-images.githubusercontent.com/104906253/172284374-ef2ed737-9f61-4371-8bff-0e0c91570115.png" width="290">  
 
 
-## Air
+## AIR
 
 ### **Destroyair** <br />
 A Destroyer, but it flies... Only attacks air.  
@@ -318,6 +318,6 @@ Heavy advanced air transport able to carry the Commander, Manhattans or Titans. 
 |  <img src="https://user-images.githubusercontent.com/104906253/172298233-da2a0d58-62f9-4d54-b117-64b3c36d3c1a.png" width="64"> | HP: 800 <br /> Build cost: 5000 <br /> DPS: 0  <br />  <br />| Max speed: 40 <br /> Acceleration: 30 <br /> Braking rate: 20 <br /> Turn rate: 180 | Vision radius: 70 <br /> <br /> <br /> <br /> | Advanced Air Factory <br />  <br /> <br /> <br />|
 
 <img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">  
 
-***
+## SEMI-TITANS
