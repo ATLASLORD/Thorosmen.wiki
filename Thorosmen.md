@@ -247,4 +247,19 @@ Laser Tank - long range, medium damage. Attacks air and surface targets. Low hea
 <img src="https://user-images.githubusercontent.com/104906253/172281901-e491f04a-14c3-4392-9851-b8a6f31df787.png" width="220">
 <img src="https://user-images.githubusercontent.com/104906253/172281905-07530149-ceeb-4000-97cd-51d7ad7e3af7.png" width="300">
 
+***
+
+### **Tanabe** <br />
+Tanky Tank. Medium-long range, lots of health. Medium-high damage with a big damage area.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172283572-a4496d22-1b0d-4578-ba7b-e5e6bf5a3a0f.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172283631-eb73b0c9-03f9-4e70-b896-590c221b3801.png" width="64"> | HP: 5410 <br /> Build cost: 5950 <br /> DPS: F  <br />  <br />| Max speed: 8 <br /> Acceleration: 100 <br /> Braking rate: 80 <br /> Turn rate: 20 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Vehicle Factory <br /> <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| Fire rate: 0.25 <br /> Max range: 190 <br /> Target: Land <br /> <br /> | Damage: 1350 <br /> Splash damage: 130 <br /> Splash radius: 40 <br /> Velocity: 450 |
+<img src="https://user-images.githubusercontent.com/104906253/172284371-1ed80c56-5b54-409e-9403-ed8e4ee92ab2.png" width="220">
+<img src="https://user-images.githubusercontent.com/104906253/172284374-ef2ed737-9f61-4371-8bff-0e0c91570115.png" width="300">
+
 
