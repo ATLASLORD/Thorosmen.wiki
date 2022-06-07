@@ -384,7 +384,8 @@ Giant Bulldozer. Crushes Everything. OOF damage. High. Crushes Mines.
 | Weapon Tool  | Ammo |
 | :--- | :--- |
 | fire rate: 50 <br /> max range: 45 <br /> Target: Land <br /> <br /> | damage: 2000 <br /> splash radius: 30 <br /> spec: pbaoe <br /> <br /> |
-<img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172325006-18f52bf1-c431-4966-8e86-61038a4e2a04.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172325002-3d61a6de-7360-4e0b-8188-a1e12453252d.png" width="300">
 
 ***
 
@@ -398,7 +399,8 @@ Big balloon airship, shoots enormous amont of homing projectiles to land and air
 | Weapon Tool  | Ammo | Ammo Death |
 | :--- | :--- | :--- |
 | fire rate: 15 <br /> max range: 100 <br /> Target: Land, Air <br /> <br /> | damage: 80 <br /> splash damage: 40 <br /> splash radius: 20  <br /> spec: tactical missile | Damage: 300 <br /> Splash damage: 100 <br /> Splash radius: 120 <br /> spec: pbaoe |
-<img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">  
+<img src="https://user-images.githubusercontent.com/104906253/172325165-c67e3706-f0a5-459f-9624-cf357a432a81.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172325174-406fbc90-e744-436a-9c92-608381deb085.png" width="300">  
 
 ## DEFENSIVE STRUCTURES  
 
@@ -408,6 +410,7 @@ Medium range straight shot cannon. Vulnerable to side attacks. Shoots air and su
 | <img src="https://user-images.githubusercontent.com/104906253/172312826-fde5606c-8ea3-455f-86e9-cc0eb8ca70a5.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172312959-af26aab9-c439-4ee4-91c1-85b020da8c7f.png" width="64"> | HP: 1000 <br /> Build cost: 1490 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Fabber <br />  <br /> <br /> <br />| Fire rate: 0.8 <br />  range: 250 <br />  <br />  <br /> | Damage:  200 radius: 10 <br /> Splash damage: 20 <br /> Splash damage radius: 18 <br /> Velocity: 1000 <br />  
+<img src="https://user-images.githubusercontent.com/104906253/172325302-5b8a61e8-e5ef-44d8-a8a8-e3746b5a7863.png" width="300">  
 
 ***
 
@@ -417,6 +420,7 @@ Plasma ball launcher. High damage, medium range. Attacks land and sea targets.
 | <img src="https://user-images.githubusercontent.com/104906253/172314507-6dbb5911-032a-4295-bc29-d824d585ea37.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172314396-21051375-ce16-4599-a0d2-73dc2b745a7b.png" width="64"> | HP: 2600 <br /> Build cost: 2050 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Fabber <br />  <br /> <br /> <br />| Energy cons: 500 <br /> Full recharge: 8 sec  <br /> Ammo stock: 1 <br /> range: 195 <br /> | Damage:  2000 radius: 10 <br /> Splash damage: 410 <br /> Splash damage radius: 55 <br /> Velocity: 50 <br />  
+<img src="https://user-images.githubusercontent.com/104906253/172325472-87d14e76-c875-446f-a22b-09ce7e5dcf9a.png" width="300">  
 
 ***
 
@@ -436,6 +440,9 @@ Advanced Artillery - Extremely long range extreme damage. Shoots nukes to clean 
 | <img src="https://user-images.githubusercontent.com/104906253/172319011-49aebe80-fb5b-42b9-b2d6-5aa772304b34.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172317926-d7d8007a-a0b8-4ad9-a226-76d3dfc04fd3.png" width="64"> | HP: 15000 <br /> Build cost: 60000 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />| Fire rate: 0.07 <br /> Ammo energy: 37500  <br /> Full recharge: 15 sec <br /> range: 600 <br /> | Dmg: 33000 radius: 125 <br /> Splash dmg: 33000 <br /> Splash dmg radius: 150 <br /> Velocity: 200 <br /> 
+
+<img src="https://user-images.githubusercontent.com/104906253/172325608-01740612-44c9-4aa3-8dfa-f11b48129d03.png" width="300">  
+
 
 
 
