@@ -201,4 +201,23 @@ Decoy landmine, moves to the enemy to be targeted.
 ***
 
 
+### **Tornado** <br />
+Drone Tank - drones go brrrrrrrrrrrrrrrrrrrrrrrrr. Attacks Land units.  
+
+| <img src="https://user-images.githubusercontent.com/104906253/172267497-07ae07e8-47ce-414f-9ea9-10224d3e30a1.png" width="64">   | Overview  | Physics | Recon  | Build by | Weapon Tool  | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172267565-93e83ebf-5a9e-4d25-a6f4-e8048c3f9ca5.png" width="64"> | HP: 1500 <br /> Build cost: 3200 <br /> DPS: 0  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision <br /> radius: 100 <br /> radar: 200 <br /> <br /> <br /> | Advanced <br /> Vehicle  <br /> Factory <br /> <br /> | Source: metal <br /> 1.2 shots per sec <br /> max range: 200 <br /> metal cons: <br /> 30 per shot <br /> Recharge: 6 sec <br /> target: Land|  spec: summon <br /> Type: staged <br />  velocity: 110 <br />  <br />  <br />  <br />  <br />  |
+
+**Squall (Tornado minion)** <br />
+Missile and Torpedo Drone - Fast, fragile, attacks land,
+
+
+| <img src="https://user-images.githubusercontent.com/104906253/172268091-3bf7c259-1f2a-4536-bc1a-c709704e8ca0.png" width="64">   | Overview  | Physics | Recon  | Weapon Tool  | Ammo  |
+| :--- | :--- | :---- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172268193-4b1cfd2d-31f3-4c91-a6ca-baabb49ffa44.png" width="64"> | HP: 21 <br /> Build cost: 5 <br /> DPS: 0  <br />  life duration: 13 sec <br />| Max speed: 80 <br /> Acceleration: 80 <br /> Braking rate: 30 <br /> Turn rate: 240 | Vision radius: 150 <br /> <br /> <br /> <br /> | fire rate: 0.8 <br /> max range: 100 <br />  target: Land <br />  <br />| damage: 50  <br /> splash damage: 20  <br /> splash radius: 0.75  <br /> velocity: 150 |
+<img src="https://user-images.githubusercontent.com/104906253/172269342-a821e0c2-42c7-422a-a413-0794e6b8793d.png" width="300">
+<img src="https://user-images.githubusercontent.com/104906253/172269800-bc5992ca-3fa8-42e2-9561-95a8152bc15f.png" width="310">
+
+***
+
 
