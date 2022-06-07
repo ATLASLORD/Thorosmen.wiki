@@ -433,7 +433,7 @@ High damage single shot weapon. Attacks orbital and air targets and intercepts d
 ***
 
 ### Nukins <br />
-High damage single shot weapon. Attacks orbital and air targets and intercepts drop pods. NEEDS TO BE CONTROLLED MANUALLY.  
+Advanced Artillery - Extremely long range extreme damage. Shoots nukes to clean large areas from very far away. Nukes are friendly.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172319011-49aebe80-fb5b-42b9-b2d6-5aa772304b34.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
