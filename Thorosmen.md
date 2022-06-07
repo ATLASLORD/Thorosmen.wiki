@@ -385,7 +385,7 @@ Giant Bulldozer. Crushes Everything. OOF damage. High. Crushes Mines.
 
 | Weapon Tool  | Ammo |
 | :--- | :--- |
-| fire rate: 50 <br /> max range: 45 <br /> Target: Land <br /> <br /> | damage: 2000 <br /> splash radius: 30 <br /> spec: pbaoe <br />  |
+| fire rate: 50 <br /> max range: 45 <br /> Target: Land <br /> <br /> | damage: 2000 <br /> splash radius: 30 <br /> spec: pbaoe <br /> <br /> |
 <img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">
 
 ***
