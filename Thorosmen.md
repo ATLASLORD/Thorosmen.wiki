@@ -377,15 +377,29 @@ Mobile Anti Nuke - Protect your army from impending doom. Heavy, but flies someh
 ***
 
 ### **Lawnmower** <br />
-Flame Tank - Extended range, heavy armored vehicle. 
+Giant Bulldozer. Crushes Everything. OOF damage. High. Crushes Mines.
 
-| <img src="https://user-images.githubusercontent.com/104906253/172119596-933fe9f4-3a4a-4bc1-b7a6-67fe4202c4c1.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| <img src="https://user-images.githubusercontent.com/104906253/172306711-63dc6798-339f-4737-9ea7-c4409193d183.png" width="64">   | Overview  | Physics | Recon  | Build by |
 | :--- | :--- | :---- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172258471-09912c6f-da38-45bb-bb3e-77483b381d28.png" width="64"> | HP: 900 <br /> Build cost: 500 <br /> DPS: 460  <br />  <br />| Max speed: 8 <br /> Acceleration: 100 <br /> Braking rate: 50 <br /> Turn rate: 90 | Vision radius: 100 <br /> <br /> <br /> <br /> | Vehicle Factory <br />  Advanced Vehicle Factory <br /> <br /> <br />|
+|  <img src="https://user-images.githubusercontent.com/104906253/172306582-52676f6f-3688-4c5b-8576-46b76d474bf1.png" width="64"> | HP: 900 <br /> Build cost: 10000 <br /> DPS: F  <br />  <br />| Max speed: 12 <br /> Acceleration: 70 <br /> Braking rate: 70 <br /> Turn rate: 60 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Vehicle Factory <br /> Advanced Fabber  <br /> <br /> <br />|
 
 | Weapon Tool  | Ammo |
 | :--- | :--- |
-| fire rate: 4 <br /> max range: 34 <br /> Target: Land <br /> <br /> | damage: 115 <br /> splash: 0 <br /> spec: beam <br />  |
+| fire rate: 50 <br /> max range: 45 <br /> Target: Land <br /> <br /> | damage: 2000 <br /> splash radius: 30 <br /> spec: pbaoe <br />  |
+<img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">
+
+***
+
+### **Flying Potato** <br />
+Giant Bulldozer. Crushes Everything. OOF damage. High. Crushes Mines.
+
+| <img src="https://user-images.githubusercontent.com/104906253/172306711-63dc6798-339f-4737-9ea7-c4409193d183.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172306582-52676f6f-3688-4c5b-8576-46b76d474bf1.png" width="64"> | HP: 900 <br /> Build cost: 10000 <br /> DPS: F  <br />  <br />| Max speed: 12 <br /> Acceleration: 70 <br /> Braking rate: 70 <br /> Turn rate: 60 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Vehicle Factory <br /> Advanced Fabber  <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| fire rate: 50 <br /> max range: 45 <br /> Target: Land <br /> <br /> | damage: 2000 <br /> splash radius: 30 <br /> spec: pbaoe <br />  |
 <img src="https://user-images.githubusercontent.com/104906253/172260199-d7e5fd1d-360a-4df9-abd6-1c7b5dcd6dd0.png" width="300">
 
 ***
