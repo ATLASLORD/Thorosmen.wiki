@@ -415,7 +415,7 @@ High damage single shot weapon. Attacks orbital and air targets and intercepts d
 ***
 
 ### Bunker <br />
-Heavy Bunker structure. Made to secure, contain and protects the commander from the enemy.
+Heavy Bunker structure. Made to secure, contain and protect the commander from the enemy.
 How to use: Select commander,press M, right clic on the bunker middle square. Wait for commander to stop on the middle square, right clic the bunker with your commander.
 To remove commander: select the bunker, clic on unload feature displayed on the right, left clic on the bunker middle square.
 
