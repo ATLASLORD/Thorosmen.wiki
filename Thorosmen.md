@@ -377,9 +377,9 @@ Big balloon airship, shoots enormous amont of homing projectiles to land and air
 | :--- | :--- | :---- | :--- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/172308632-985bf195-f6d8-4dd4-889f-f76fcfabd52d.png" width="64"> | HP: 15000 <br /> Build cost: 15000 <br /> DPS: F  <br />  <br />| Max speed: 10 <br /> Acceleration: 5 <br /> Braking rate: 30 <br /> Turn rate: 30 | Vision radius: 150 <br /> <br /> <br /> <br /> | Advanced Air Factory <br /> Advanced Fabber  <br /> <br /> <br />|
 
-| Weapon Tool  | Ammo |  Weapon Tool 2 | Ammo 2 | Ammo Death |
-| :--- | :--- | :--- | :--- | :--- |
-| fire rate: 15 <br /> max range: 100 <br /> Target: Land, Air <br /> <br /> | damage: 80 <br /> splash damage: 40 <br /> splash radius: 20  <br /> spec: tactical missile |  fire rate: 2 <br /> max range: 150 <br /> Target: Air <br /> <br />  | damage: 30 <br /> splash damage: 0 <br /> splash radius: 0  <br /> spec: beam | Damage: 300 <br /> Splash damage: 100 <br /> Splash radius: 120 <br /> spec: pbaoe |
+| Weapon Tool  | Ammo |  Weapon Tool 2 | Ammo 2 | Weapon Tool 3 | Ammo 3 |Ammo Death |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| fire rate: 15 <br /> max range: 100 <br /> Target: Land, Air <br /> <br /> | damage: 80 <br /> splash damage: 40 <br /> splash radius: 20  <br /> spec: tactical missile |  fire rate: 2 <br /> max range: 150 <br /> Target: Air <br /> <br />  | damage: 30 <br /> splash damage: 0 <br /> splash radius: 0  <br /> spec: beam |  fire rate: 0.5 <br /> max range: 120 <br /> Target: Air <br /> <br />  | damage: 300 <br /> splash damage: 300 <br /> splash radius: 4  <br /> spec: beam | Damage: 300 <br /> Splash damage: 100 <br /> Splash radius: 120 <br /> spec: pbaoe |
 <img src="https://user-images.githubusercontent.com/104906253/172325165-c67e3706-f0a5-459f-9624-cf357a432a81.png" width="300">
 <img src="https://user-images.githubusercontent.com/104906253/172325174-406fbc90-e744-436a-9c92-608381deb085.png" width="300">  
 
