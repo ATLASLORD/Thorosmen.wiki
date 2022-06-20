@@ -419,7 +419,7 @@ Heavy Bunker structure. Made to secure, contain and protect the commander from t
 How to use: Select commander, right clic the bunker with it.
 To remove commander: select the bunker, clic on unload feature displayed on the right, left clic on the bunker.
 
-| <img src="https://user-images.githubusercontent.com/104906253/173497864-e84ab476-d848-4d3f-8879-9986c79e4609.png" width="64">   | Overview  | Recon  | Build by |
+| <img src="https://user-images.githubusercontent.com/104906253/174663870-382a4d12-70ce-43d6-8397-e1af6819f1a4.png" width="64">   | Overview  | Recon  | Build by |
 | :--- | :--- | :---- | :--- |
 |  <img src="https://user-images.githubusercontent.com/104906253/174663684-9e605f64-b36d-445c-aba8-669d91c04150.png" width="64"> | HP: 160000 <br /> Build cost: 6000 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />
 
@@ -444,10 +444,9 @@ Advanced Metal Economy - Generates metal by destroying an area. Damage to every 
 
 | <img src="https://user-images.githubusercontent.com/104906253/174663359-1c8022cd-7abb-486b-bffa-d20a94d3fb59.png" width="64">   | Overview  | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/174663409-daeb1e1c-be85-4b9b-95b6-87011c1551f2.png" width="64"> | HP: 12000 <br /> Build cost: 5000 <br />  <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />| Fire rate: 4 <br /> Start after: 9 sec  <br /> range: 140 <br />  <br /> | Dmg: 100 radius: 140 <br /> Splash dmg: 100 <br /> Splash dmg radius: 100 <br /> friendly fire: true <br /> 
+|  <img src="https://user-images.githubusercontent.com/104906253/174663409-daeb1e1c-be85-4b9b-95b6-87011c1551f2.png" width="64"> | HP: 10000 <br /> Build cost: 5000 <br /> Metal per sec: 100 <br />  <br /> | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced Fabber <br />  <br /> <br /> <br />| Fire rate: 4 <br /> Start after: 9 sec  <br /> range: 140 <br />  <br /> | Dmg: 100 radius: 140 <br /> Splash dmg: 100 <br /> Splash dmg radius: 100 <br /> friendly fire: true <br /> 
 
 <img src="https://user-images.githubusercontent.com/104906253/174663577-a5339d5e-bde4-47d4-ba11-b8bbc46842fd.png" width="300">  
-
 
 
 
