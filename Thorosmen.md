@@ -264,7 +264,7 @@ A Destroyer, but it flies... Only attacks air.
 ***
 
 ### **Banana** <br />
-Flying bananas are real. Flying submarine, high range, low damage. Attacks land and air targets.  
+Peanut Butter Jelly Time! Fast Flying Submarine equipped with many medium range tactical missiles that target air and land.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172292928-da492472-400e-4d0a-96de-96e987793a02.png" width="64">   | Overview  | Physics | Recon  | Build by |
 | :--- | :--- | :---- | :--- | :--- |
