@@ -272,9 +272,9 @@ Peanut Butter Jelly Time! Fast Flying Submarine equipped with many medium range 
 
 | Weapon Tool  | Ammo |
 | :--- | :--- |
-| fire rate: 5 <br /> max range: 110 <br /> Target: Land, Air <br /> <br /> | Type: Tactical missile <br /> damage: 40 <br /> splash: 0 <br /> velocity: 140  |
-<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300">
-<img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
+| fire rate: 5 <br /> max range: 110 <br /> Target: Land, Air <br /> <br /> | Type: Tactical missile <br /> damage: 40 <br /> splash dmg: 25 r: 10 <br /> velocity: 140  |
+
+<img src="https://user-images.githubusercontent.com/104906253/172293537-10efd7e8-801c-4d01-bbc1-1397a8bcccf2.png" width="300"> <img src="https://user-images.githubusercontent.com/104906253/172293532-aea1c6b1-f28a-447a-a686-137933062c2f.png" width="260">
 
 ***
 
