@@ -381,7 +381,7 @@ Big balloon airship, shoots enormous amont of homing projectiles to land and air
 
 | Weapon Tool  | Ammo |  Weapon Tool 2 | Ammo 2 | Weapon Tool 3 | Ammo 3 |Ammo Death |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| fire rate: 15 <br /> max range: 100 <br /> Target: Land, Air <br /> <br /> | damage: 60 <br /> splash damage: 30 <br /> splash radius: 15  <br /> spec: tactical missile |  fire rate: 2 <br /> max range: 140 <br /> Target: Air <br /> <br />  | damage: 30 <br /> splash damage: 0 <br /> splash radius: 0  <br /> spec: beam |  fire rate: 0.5 <br /> max range: 140 <br /> Target: Air <br /> <br />  | damage: 300 <br /> splash damage: 300 <br /> splash radius: 4  <br /> spec: beam | Damage: 300 <br /> Splash damage: 100 <br /> Splash radius: 120 <br /> spec: pbaoe |
+| fire rate: 15 <br /> max range: 100 <br /> Target: Land, Air <br /> <br /> | damage: 60 <br /> splash damage: 30 <br /> splash radius: 15  <br /> spec: tactical missile |  fire rate: 2 <br /> max range: 140 <br /> Target: Air <br /> <br />  | damage: 30 <br /> splash damage: 0 <br /> splash radius: 0  <br /> spec: beam |  fire rate: 0.5 <br /> max range: 140 <br /> Target: Air <br /> <br />  | damage: 300 <br /> splash damage: 300 <br /> splash radius: 4  <br /> spec: beam | Damage: 600 <br /> Splash damage: 300 <br /> Splash radius: 120 <br /> spec: pbaoe |
 <img src="https://user-images.githubusercontent.com/104906253/172325165-c67e3706-f0a5-459f-9624-cf357a432a81.png" width="300">
 <img src="https://user-images.githubusercontent.com/104906253/172325174-406fbc90-e744-436a-9c92-608381deb085.png" width="300">  
 
