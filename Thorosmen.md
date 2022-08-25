@@ -340,8 +340,7 @@ Semi titan boom unit. Summons a horde of boombots that contains Wildfire explosi
 |  <img src="https://user-images.githubusercontent.com/104906253/172302253-c97dfb2e-f7f2-40dd-aa44-796cd034a6d4.png" width="64"> | HP: 8300 <br /> Build cost: 10000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 50 <br /> Braking rate: -1 <br /> Turn rate: 100 | Vision radius: <br /> 90  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br />  range: 250 <br /> fire rate: 3.6 <br /> recharge: 9 sec <br /> | type: summon <br /> energy cost: 2.5 <br /> speed: 60 <br /> turn rate: 720 <br />
 
 **Wild Boombot (Fef minion)** <br />
-boombot - destructs when touching any enemy unit to deal high area damage . <br />
-I remember reading an old sailor's proverb: Piss on wildfire and your cock burns off.
+boombot - destructs when touching any enemy unit to deal high area damage .
 
 | <img src="https://user-images.githubusercontent.com/104906253/172095538-8f0a6e46-638d-4baa-885f-670f44b962fd.png" width="64">   | Overview  | Physics | Recon  | Weapon Tool  | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- |
@@ -350,6 +349,25 @@ I remember reading an old sailor's proverb: Piss on wildfire and your cock burns
 <img src="https://user-images.githubusercontent.com/104906253/172324610-852c802b-7e06-4f70-952d-642c7bee97aa.png" width="240"> 
 <img src="https://user-images.githubusercontent.com/104906253/172324604-a760598c-57b1-40b6-8b35-43f0c43e2c9a.png" width="300"> 
 
+
+***
+
+### Ilegal <br />
+Semi titan anti land unit. Durable. 
+
+| <img src="https://user-images.githubusercontent.com/104906253/172302356-7069e379-d289-413c-bac4-fcd7b62907b2.png" width="64">   | Overview  | Physics | Recon  | Build by | Tool Weapon | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172302253-c97dfb2e-f7f2-40dd-aa44-796cd034a6d4.png" width="64"> | HP: 8300 <br /> Build cost: 10000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 50 <br /> Braking rate: -1 <br /> Turn rate: 100 | Vision radius: <br /> 90  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br />  range: 250 <br /> fire rate: 3.6 <br /> recharge: 9 sec <br /> | type: summon <br /> energy cost: 2.5 <br /> speed: 60 <br /> turn rate: 720 <br />
+
+
+***
+
+### GrayGoo Spider <br />
+Releases experimental self duplicating flammable nanovirus on death. Only targets mobile units (commanders and structures not targeted).'I remember reading an old sailor's proverb: Piss on wildfire and your cock burns off.
+
+| <img src="https://user-images.githubusercontent.com/104906253/172302356-7069e379-d289-413c-bac4-fcd7b62907b2.png" width="64">   | Overview  | Physics | Recon  | Build by | Tool Weapon | Ammo |
+| :--- | :--- | :---- | :--- | :--- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172302253-c97dfb2e-f7f2-40dd-aa44-796cd034a6d4.png" width="64"> | HP: 8300 <br /> Build cost: 10000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 50 <br /> Braking rate: -1 <br /> Turn rate: 100 | Vision radius: <br /> 90  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br />  range: 250 <br /> fire rate: 3.6 <br /> recharge: 9 sec <br /> | type: summon <br /> energy cost: 2.5 <br /> speed: 60 <br /> turn rate: 720 <br />
 
 
 ***
