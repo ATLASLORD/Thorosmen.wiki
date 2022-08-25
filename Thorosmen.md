@@ -38,7 +38,7 @@ Kamikaze Trees launcher - shoots moving land mines trees to the enemy.
 
 | <img src="https://user-images.githubusercontent.com/104906253/172079072-abecd669-737e-4dbf-8806-cd540561f59a.png" width="64">   | Overview  | Physics | Recon  | Build by | Tool Weapon | Ammo |
 | :--- | :--- | :---- | :--- | :--- | :--- | :--- |
-|  <img src="https://user-images.githubusercontent.com/104906253/172079410-898a6af6-5006-473f-b6ca-22af24d4bbb5.png" width="64"> | HP: 2000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br />  range: 230 <br /> fire rate: 3 <br /> recharge: 20 sec <br /> | type: summon <br /> energy cost: 5 <br /> speed: 60 <br /> turn rate: 270 <br />
+|  <img src="https://user-images.githubusercontent.com/104906253/172079410-898a6af6-5006-473f-b6ca-22af24d4bbb5.png" width="64"> | HP: 2000 <br /> Build cost: 5000 <br />  <br />  <br />| Max speed: 10 <br /> Acceleration: 100 <br /> Braking rate: 100 <br /> Turn rate: 180 | Vision radius: <br /> 100  <br /> <br /> <br /> | Advanced <br /> Bot Factory  <br /> <br /> <br />| source: energy <br />  range: 120 <br /> fire rate: 6 <br /> recharge: 10 sec <br /> | type: summon <br /> energy cost: 5 <br /> speed: 60 <br /> turn rate: 270 <br />
 
 **Moving Tree-Mine (Angry Tree minion)** <br />
 moving mine - destructs when touching any enemy unit to deal very high area damage .  fast and sneaky.
@@ -77,7 +77,7 @@ Shoots white holes that keep enemy far away, Ideal for turtling.
 
 | Weapon Tool  | Ammo |
 | :--- | :--- |
-| fire rate: 0.2 <br /> max range: 250 <br /> Target: Land and sea <br /> <br /> | damage: 0 <br /> splash: 0 <br /> spec: summon <br />velocity: 160 |
+| fire rate: 0.2 <br /> max range: 250 <br /> Target: Land and sea <br /> radius: 22 <br /> | damage: 0 <br /> splash: 0 <br /> spec: summon <br />velocity: 160 |
 <img src="https://user-images.githubusercontent.com/104906253/172083792-9ed0eab9-c21e-49ca-8412-c84722a30683.png" width="300"> 
 
 ***
@@ -128,6 +128,20 @@ Air Bomb Bot - Self destructs to deal very heavy damage over a nearby area. Extr
 <img src="https://user-images.githubusercontent.com/104906253/172097043-0e6b679a-0453-469b-a094-8ca403a7228d.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172097807-ae93d75d-d4cf-409f-82d8-64bcbf33c0de.png" width="280">
 <img src="https://user-images.githubusercontent.com/104906253/172097513-b5ad7b86-03d4-4560-a13a-aa569dbce812.png" width="280">  
+
+***
+
+### **Wall F** <br />
+Projection Wall High regen Shield Vehicle (4 layers) - Protects from direct projectiles. Can destroy white holes. Vulnerable to long range and air ammos.
+
+| <img src="https://user-images.githubusercontent.com/104906253/172270423-d52f51a0-6bde-423e-a819-f3f110d25919.png" width="64">   | Overview  | Physics | Recon  | Build by |
+| :--- | :--- | :---- | :--- | :--- |
+|  <img src="https://user-images.githubusercontent.com/104906253/172270514-8b003fe5-1802-4294-9a64-05a6560dc416.png" width="64"> | HP: 2500 <br /> Build cost: 5000 <br /> DPS: 0  <br />  <br />| Max speed: 14 <br /> Acceleration: 140 <br /> Braking rate: 140 <br /> Turn rate: 90 | Vision radius: 100 <br /> <br /> <br /> <br /> | Advanced Vehicle Factory <br /> <br /> <br /> <br />|
+
+| Weapon Tool  | Ammo |
+| :--- | :--- |
+| energy cons: 1500 per shot <br /> max range: 80 <br /> ammo full recharge : 36 sec <br /> stored ammo: 96 | Type: beam <br /> Target: direct projectiles <br />  <br />  <br /> |
+<img src="https://user-images.githubusercontent.com/104906253/172271918-053ebb70-c830-4811-80ad-13cb4ae4cf48.png" width="300">
 
 ## VEHICLES
 
@@ -241,7 +255,7 @@ Tanky Tank. Medium-long range, lots of health. Medium-high damage with a big dam
 
 | Weapon Tool  | Ammo |
 | :--- | :--- |
-| Fire rate: 0.25 <br /> Max range: 200 <br /> Target: Land <br /> <br /> | Damage: 1350 <br /> Splash damage: 130 <br /> Splash radius: 40 <br /> Velocity: 450 |
+| Fire rate: 0.25 <br /> Max range: 190 <br /> Target: Land <br /> <br /> | Damage: 1350 <br /> Splash damage: 130 <br /> Splash radius: 40 <br /> Velocity: 450 |
 <img src="https://user-images.githubusercontent.com/104906253/172284371-1ed80c56-5b54-409e-9403-ed8e4ee92ab2.png" width="220">
 <img src="https://user-images.githubusercontent.com/104906253/172284374-ef2ed737-9f61-4371-8bff-0e0c91570115.png" width="290">  
 
