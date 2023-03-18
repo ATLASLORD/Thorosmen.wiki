@@ -4,6 +4,7 @@
 From spark that directly teleports to the enemy to landmine-trees replicator, passing by laser eyed anti-air bots as well as flying submarines.  
 Players that search new ways to annihilate the enemy will be entertained for sure.**
 
+![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 ***
 # <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />
 
@@ -106,9 +107,10 @@ Players that search new ways to annihilate the enemy will be entertained for sur
 </details>
 
 <!-- Prado -->
+
 <details>
   <summary>
-    <img src="https://user-images.githubusercontent.com/104906253/225925188-2b9f3cbd-7475-4e91-800a-99290b3b69c0.png" width="400"  />
+    <img src="https://user-images.githubusercontent.com/104906253/226105092-ba2d8f5e-7c3c-4a96-90b7-bd567ebc1ac8.png" width="400"  />
   </summary>
 <img src="https://user-images.githubusercontent.com/104906253/225869775-f05b3f09-4637-451f-b0e0-0809e62c3f5b.png" alt="Click here" width="3000" />
 </details>
@@ -191,7 +193,7 @@ Players that search new ways to annihilate the enemy will be entertained for sur
 <!-- Hindenburg -->
 <details>
   <summary>
-    <img src="https://user-images.githubusercontent.com/104906253/225925167-d71855f9-07dc-4851-a116-c9fc4c478832.png" width="400"  />
+    <img src="https://user-images.githubusercontent.com/104906253/226111727-89cf3648-3677-4b79-84cd-ef9f5ce8ef5c.png" width="400"  />
   </summary>
 <img src="https://user-images.githubusercontent.com/104906253/225869775-f05b3f09-4637-451f-b0e0-0809e62c3f5b.png" alt="Click here" width="3000" />
 </details>
