@@ -6,7 +6,7 @@ Players that search new ways to annihilate the enemy will be entertained for sur
 
 ![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 ***
-# <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />
+## <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />
 
 ## `DATABASE`
 <!-- Basic -->
