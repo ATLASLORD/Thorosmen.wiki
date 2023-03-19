@@ -14,7 +14,7 @@ Players that search new ways to annihilate the enemy will be entertained for sur
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925206-2a5a7135-1259-4dd2-bb97-f85de4f317f9.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172261-233e578d-cc11-4a98-9198-492ea90ca51a.png" alt="Click here" width="1000" />
+<img src="https://user-images.githubusercontent.com/104906253/226172261-233e578d-cc11-4a98-9198-492ea90ca51a.png" alt="Click here" width="3000" />
 </details>
 
 <details>
