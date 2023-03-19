@@ -1,14 +1,13 @@
-## Welcome to the Thorosmen wiki!
+## Welcome Commander!
 
-**This PA Mod adds about 30 new weird and exotic units: the Thorosmen, to bring more fun and variety to the game.
-From spark that directly teleports to the enemy to landmine-trees replicator, passing by laser eyed anti-air bots as well as flying submarines.  
-Players that search new ways to annihilate the enemy will be entertained for sure.**
+**This PA Mod adds around 30 unique and extraordinary units, known as Thorosmen, to inject additional excitement and variety into the game.
+The lineup includes 8 semi-titan units, such as the radar jammer bot and the mobile anti-nuke pyramid, alongside advanced units like the mobile regenerative shield walls and laser-eyed anti-aircraft robots. Additionally, a specially designed bunker is included to safeguard the Commander.
+Players seeking innovative methods to vanquish their foes will undoubtedly find themselves entertained.**
 
 ![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 ***
 ## <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />
 
-## `DATABASE`
 <!-- Basic -->
 <details >
   <summary>
