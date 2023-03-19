@@ -6,8 +6,6 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 
 ![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 
-[WIKI](https://github.com/ATLASLORD/Thorosmen/wiki) | [AMA](https://github.com/ATLASLORD/Thorosmen/discussions/7)
-| [Download](https://github.com/ATLASLORD/Thorosmen/archive/refs/heads/main.zip)
 
 ## _______________________________________________________________________________________
 
