@@ -1,14 +1,13 @@
 ## Welcome Commander!
-
 **This PA Mod adds around 30 unique and extraordinary units, known as Thorosmen, to inject additional excitement and variety into the game.  
 The lineup includes 8 semi-titan units, such as the radar jammer bot and the mobile anti-nuke pyramid, alongside advanced units like the mobile regenerative shield walls and laser-eyed anti-aircraft robots.  
 Additionally, a specially designed bunker is included to safeguard the Commander.  
 Players seeking innovative methods to vanquish their foes will undoubtedly find themselves entertained.**
 
-![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 ***
-## <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />
-
+<details>
+  <summary><img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  /></summary>
+  
 <!-- Basic -->
 <details >
   <summary>
@@ -249,5 +248,9 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 <img src="https://user-images.githubusercontent.com/104906253/226172260-220c6866-080b-414c-a802-fd58c41aa8c4.png" alt="Click here" width="3000" />
 </details>
 
+</details>
 
+***
+
+![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 
