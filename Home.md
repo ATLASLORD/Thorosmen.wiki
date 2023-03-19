@@ -9,7 +9,8 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 [WIKI](https://github.com/ATLASLORD/Thorosmen/wiki) | [AMA](https://github.com/ATLASLORD/Thorosmen/discussions/7)
 | [Download](https://github.com/ATLASLORD/Thorosmen/archive/refs/heads/main.zip)
 
-##   .
+## __________________________________________________________________________________________________________________________
+
 <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />  
 
 
