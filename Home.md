@@ -6,8 +6,8 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 
 ![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
 
+### <span id="invisible-header"></span>
 
-## _______________________________________________________________________________________
 
 ## <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />  
 
