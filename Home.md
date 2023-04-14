@@ -23,6 +23,17 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 <img src="https://user-images.githubusercontent.com/104906253/226172261-233e578d-cc11-4a98-9198-492ea90ca51a.png" alt="Click here" width="3000" />
 </details>
 
+<!-- Basic -->
+<details >
+  <summary>
+    <img src="https://user-images.githubusercontent.com/104906253/232144135-5d53fed3-3c6b-46de-ba6d-e36d5083e268.png" width="400"  />
+  </summary>
+<img src="https://user-images.githubusercontent.com/104906253/232144207-289dd9a6-7c2c-4453-86af-46727f1280cc.png" alt="Click here" width="3000" />
+</details>
+
+
+
+
 <details>
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925179-dc83d9d0-ae63-46ad-b555-502767f931f9.png" width="400"  />
@@ -44,7 +55,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925184-13e99128-59fc-4b7b-96ae-34b55a479654.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172245-6251e818-c948-404c-8a40-e302cc30260b.png" alt="Click here" width="3000" />
+<img src="https://user-images.githubusercontent.com/104906253/232145296-d8785f20-8bee-40cc-a5c5-2f4a79be15ca.png" alt="Click here" width="3000" />
 </details>
 
 <!-- WallF -->
@@ -110,7 +121,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925163-4a50ad3b-9045-4e96-b144-32f60a06a043.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172235-9a8bb5aa-4fc7-4eb6-8436-74c92577bf8e.png" alt="Click here" width="3000" />
+<img src="https://user-images.githubusercontent.com/104906253/232145304-e2cf66ad-f6dc-4c85-9574-3ffba37296f4.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Prado -->
@@ -129,6 +140,14 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
     <img src="https://user-images.githubusercontent.com/104906253/225925209-132d383b-89e9-4d26-b636-2cdc796533f9.png" width="400"  />
   </summary>
 <img src="https://user-images.githubusercontent.com/104906253/226172263-f120c45e-96bb-402c-a722-97121c54c6b7.png" alt="Click here" width="3000" />
+</details>
+
+<!-- Lolis -->
+<details>
+  <summary>
+    <img src="https://user-images.githubusercontent.com/104906253/232144616-13916463-8578-4545-99ed-bc043603432c.png" width="400"  />
+  </summary>
+<img src="https://user-images.githubusercontent.com/104906253/232144959-b287b271-6a6c-48b3-8acb-94c08abd1947.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Binho -->
@@ -170,7 +189,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925181-23acfe05-9f1f-43c5-975f-78b8ee777072.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172242-e0da71e2-f396-4b91-bc8f-528961aa1204.png" alt="Click here" width="3000" />
+<img src="https://user-images.githubusercontent.com/104906253/232145287-b646c7b2-7527-4a98-a37d-e944994fbc81.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Ilegal -->
@@ -178,8 +197,19 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925192-8383838d-5014-46b4-a2a2-05bc5e5f0b0c.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172249-1691981a-80a9-45d0-94fb-e5c80c229f19.png" alt="Click here" width="3000" />
+<img src="https://user-images.githubusercontent.com/104906253/232145302-6ec16e6c-b11f-4b1a-a2b4-17b4d1c5b1bc.png" alt="Click here" width="3000" />
 </details>
+
+<!-- Tilha -->
+<details>
+  <summary>
+    <img src="https://user-images.githubusercontent.com/104906253/232143892-615b384f-53f2-4c81-aec0-087cea353a24.png" width="400"  />
+  </summary>
+<img src="https://user-images.githubusercontent.com/104906253/232143826-c7460644-7ff8-41e1-b4ae-311c033e0a53.png" alt="Click here" width="3000" />
+</details>
+
+
+
 
 <!-- Toblerone -->
 <details>
@@ -202,7 +232,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/226111727-89cf3648-3677-4b79-84cd-ef9f5ce8ef5c.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172248-427fba4c-38b9-4b0e-b319-3ad25b1a1e42.png" alt="Click here" width="3000" />
+<img src="https://user-images.githubusercontent.com/104906253/232145298-efb710cd-68c9-4fc4-885e-c27f48a8ad94.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Structure______________________________________________________________________________________________________ -->
@@ -254,6 +284,9 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   </summary>
 <img src="https://user-images.githubusercontent.com/104906253/226172260-220c6866-080b-414c-a802-fd58c41aa8c4.png" alt="Click here" width="3000" />
 </details>
+
+
+
 
 
 
