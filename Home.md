@@ -66,6 +66,14 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 <img src="https://user-images.githubusercontent.com/104906253/226172266-9c54a7fe-f820-4338-8d74-bca1cf6020cf.png" alt="Click here" width="3000" />
 </details>
 
+<!-- Voltar -->
+<details>
+  <summary>
+    <img src="https://user-images.githubusercontent.com/104906253/234705737-26929ff3-d157-4a52-ac89-ed25f8f3d507.png" width="400"  />
+  </summary>
+<img src="https://user-images.githubusercontent.com/104906253/234705654-26fee087-23ed-4c30-90e1-1fc109af1dd1.png" alt="Click here" width="3000" />
+</details>
+
 <!-- Sakura -->
 <details>
   <summary>
