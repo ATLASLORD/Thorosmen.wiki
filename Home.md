@@ -274,7 +274,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925172-dedf26b9-9f8f-4101-a225-b179376591bb.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172238-f0963bea-b0f7-4a4e-8a55-b334f8224884.png" alt="Click here" width="3000" />
+<img src="https://user-images.githubusercontent.com/104906253/234714740-b1cb23ee-8878-475c-aad1-cada848245aa.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Metalassim -->
