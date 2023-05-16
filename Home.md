@@ -79,7 +79,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925202-c0097f51-b22f-4cfa-9c25-df40b7269588.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172258-bff82224-5ea6-408e-bb7d-57acc09a3e5e.png" alt="Click here" width="3000" />
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/32f09993-5d1b-4dd9-b73c-5ff7da719c60.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Angry Tree -->
