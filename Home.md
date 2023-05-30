@@ -71,7 +71,15 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/234705737-26929ff3-d157-4a52-ac89-ed25f8f3d507.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/234705654-26fee087-23ed-4c30-90e1-1fc109af1dd1.png" alt="Click here" width="3000" />
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/73da3e8f-530a-4b6a-8603-8da2a97bfacf.png" alt="Click here" width="3000" />
+</details>
+
+<!-- Freezer -->
+<details>
+  <summary>
+    <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/cb359142-a466-4cd6-86ad-448ab2f1261a" width="400"  />
+  </summary>
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/201e44ae-3bd2-439f-929c-63df44d53540.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Sakura -->
