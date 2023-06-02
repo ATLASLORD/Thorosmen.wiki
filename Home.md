@@ -137,7 +137,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925163-4a50ad3b-9045-4e96-b144-32f60a06a043.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/232145304-e2cf66ad-f6dc-4c85-9574-3ffba37296f4.png" alt="Click here" width="3000" />
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/0226dfe6-d7ff-4910-8678-168661b5c9b3.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Prado -->
