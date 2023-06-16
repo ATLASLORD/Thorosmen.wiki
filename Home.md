@@ -82,12 +82,13 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/201e44ae-3bd2-439f-929c-63df44d53540.png" alt="Click here" width="3000" />
 </details>
 
+
 <!-- Sakura -->
 <details>
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925202-c0097f51-b22f-4cfa-9c25-df40b7269588.png" width="400"  />
   </summary>
-<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/32f09993-5d1b-4dd9-b73c-5ff7da719c60.png" alt="Click here" width="3000" />
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/c58424d2-7664-47a8-8783-ab750b6d3403.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Angry Tree -->
@@ -103,7 +104,7 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
   <summary>
     <img src="https://user-images.githubusercontent.com/104906253/225925188-2b9f3cbd-7475-4e91-800a-99290b3b69c0.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172247-2ff93ba5-28ba-4d86-a139-ead879a7d6e3.png" alt="Click here" width="3000" />
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/082a1452-db00-4831-b42f-cf1c543f1d18.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Vehicles -->
@@ -147,6 +148,15 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
     <img src="https://user-images.githubusercontent.com/104906253/226105092-ba2d8f5e-7c3c-4a96-90b7-bd567ebc1ac8.png" width="400"  />
   </summary>
 <img src="https://user-images.githubusercontent.com/104906253/226172257-1e72e670-87fc-4ad9-9b2b-00c2ea240a42.png" alt="Click here" width="3000" />
+</details>
+
+<!-- Gungnir -->
+
+<details>
+  <summary>
+    <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/6ada5359-d967-413b-9afa-610d0b2276f6.png" width="400"  />
+  </summary>
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/5137e065-b48e-49ad-bc5d-eb6b0d071747.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Air -->
