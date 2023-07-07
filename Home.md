@@ -66,6 +66,15 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 <img src="https://user-images.githubusercontent.com/104906253/226172266-9c54a7fe-f820-4338-8d74-bca1cf6020cf.png" alt="Click here" width="3000" />
 </details>
 
+
+<!-- Drill -->
+<details>
+  <summary>
+    <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/6806c297-150b-4286-91cf-d71770102447.png" width="400"  />
+  </summary>
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/86eca346-64d2-4b71-a22c-196b16c605c7.png" alt="Click here" width="3000" />
+</details>
+
 <!-- Voltar -->
 <details>
   <summary>
@@ -125,12 +134,13 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 <img src="https://user-images.githubusercontent.com/104906253/226172262-010721bf-d017-4f1d-b8c5-2c3f1ba0237e.png" alt="Click here" width="3000" />
 </details>
 
+
 <!-- Aegis -->
 <details>
   <summary>
-    <img src="https://user-images.githubusercontent.com/104906253/225925156-4891f0f9-93f2-4479-97b2-2489eac0a48a.png" width="400"  />
+    <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/4ba262d8-352d-4ec4-9df8-41822d9e579f.png" width="400"  />
   </summary>
-<img src="https://user-images.githubusercontent.com/104906253/226172231-aa938077-7b38-448e-b1b0-a738c8158f09.png" alt="Click here" width="3000" />
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/4db992f6-289d-4a1a-9842-9d2e93f70d08.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Beenado -->
@@ -293,6 +303,14 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
     <img src="https://user-images.githubusercontent.com/104906253/225925172-dedf26b9-9f8f-4101-a225-b179376591bb.png" width="400"  />
   </summary>
 <img src="https://user-images.githubusercontent.com/104906253/234714740-b1cb23ee-8878-475c-aad1-cada848245aa.png" alt="Click here" width="3000" />
+</details>
+
+<!-- Spell Heal -->
+<details>
+  <summary>
+    <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/570a1615-bcc4-4e4e-8790-1ace2fab6fd3.png" width="400"  />
+  </summary>
+<img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/dc474430-9012-41bc-ab2f-1d68b7be43d4.png" alt="Click here" width="3000" />
 </details>
 
 <!-- Metalassim -->
