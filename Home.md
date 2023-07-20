@@ -10,7 +10,8 @@ Players seeking innovative methods to vanquish their foes will undoubtedly find 
 
 ***
 
-## <img src="https://user-images.githubusercontent.com/104906253/225938926-66055e98-d5b7-4da9-ba06-360fe560ff32.png" width="500"  />  
+
+## <img src="https://github.com/ATLASLORD/Thorosmen/assets/104906253/7d9b18c7-d221-4077-810a-949fbdcc0a2b" width="550"  />  
 
 
 
