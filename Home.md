@@ -4,7 +4,9 @@ The lineup includes 9 semi-titan units, such as the radar jammer bot and the mob
 Additionally, a specially designed bunker is included to safeguard the Commander.  
 Players seeking innovative methods to vanquish their foes will undoubtedly find themselves entertained.**
 
-![wallpaper_5](https://user-images.githubusercontent.com/104906253/226111826-a415d314-75fa-41da-bd7c-78b75a9910e2.png)
+![thorosmen_wallpaper_720_20_alpha](https://github.com/ATLASLORD/Thorosmen/assets/104906253/5c3951ac-bf93-4259-8e07-1af721a63c01)
+
+
 
 ### <a id="unitdatabase"></a>
 
